@@ -1,0 +1,42 @@
+# ===== 编译生成文件 =====
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.out
+
+# ===== Keil / MDK =====
+*.uvgui*
+*.uvoptx
+*.uvprojx
+*.dep
+*.crf
+*.bak
+*.tmp
+
+# ===== IAR =====
+*.eww
+*.ewp
+*.ewd
+Debug/
+Release/
+
+# ===== STM32CubeIDE =====
+.build/
+Debug/
+Release/
+
+# ===== CubeMX =====
+*.ioc.bak
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 编辑器 =====
+.vscode/
+.
